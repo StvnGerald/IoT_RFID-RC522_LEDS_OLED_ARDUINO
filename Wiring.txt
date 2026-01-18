@@ -1,0 +1,20 @@
+RFID-RC522
+SDA  : D10
+SCK  : D13
+MOSI : D11
+MISO : D12
+IRQ  : none
+GND 
+RST  : 9
+VCC  : 3.3V
+
+LEDS
+green : 7
+red   : 2
+connect resistor (220ohm) to ground line
+
+OLED
+VCC : 5V
+GND
+SCL : A5
+SDA : A4
